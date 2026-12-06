@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Portfolio
 
 ## About
@@ -19,3 +20,7 @@ To learn Git and GitHub repository management.
 
 ## Author
 Ramya
+=======
+# student-portfolio
+My First GitHub Practical
+>>>>>>> 69fac2abc90c7e113e0a181a87c9b1b9a07eb0a7
